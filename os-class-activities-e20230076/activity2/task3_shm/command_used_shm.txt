@@ -1,0 +1,20 @@
+  444  nano shm-consumer.c
+  445  gcc -o shm-producer.c -lrt
+  446  gcc -o shm-consumer.c -lrt
+  447  gcc -o shm-producer shm-producer.c -lrt
+  448  gcc -o shm-consumer shm-consumer.c -lrt
+  449  ls -l
+  450  find ~/activity2-work -name 'shm-*.c' 
+  451  nano shm-producer.c
+  452  lss -l shm-producer.c
+  453  ls -l shm-producer
+  454  ls -l shm-producer.c
+  455  nano shm-consumer.c
+  456  ls -l shm-consumer.c
+  457  gcc -o shm-producer shm-producer.c -lrt
+  458  gcc -o shm-consumer shm-consumer.c -lrt
+  459  ls -l
+  460  ./shm-producer
+  461  ./shm-consumer > result-shm-ipc.txt
+  462  cat result-shm-ipc.txt
+  463  history | tail -n 20 > command_used_shm.txt

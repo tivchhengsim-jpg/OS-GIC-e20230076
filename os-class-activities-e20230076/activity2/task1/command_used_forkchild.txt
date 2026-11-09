@@ -1,0 +1,20 @@
+  416  ln -li source.txt hard.txt soft.txt | tee ../evidence/links.txt
+  417  ls -li source.txt hard.txt soft.txt | tee ../evidence/links.txt
+  418  mv -- source.txt renamed.txt
+  419  cat hard.txt
+  420  readlink soft.txt
+  421  cat soft.txt 2>&1 | tee -a ../evidence/links.txt
+  422  cd ~/os-gic-e20230076
+  423  pwd
+  424  ls
+  425  mkdir -p ~/activity2-work/task1
+  426  cd ~/activity2-work/task1
+  427  pwd
+  428  gcc --version
+  429  nano forkchild.c
+  430  gcc -o forkchild forkchild.c
+  431  ls -l forkchild forkchild.c
+  432  ./forkchild > result_forkchild.txt 2>&1
+  433  cat result_forkchild.txt
+  434  ./forkchild
+  435  history | tail -n 20 > command_used_forkchild.txt

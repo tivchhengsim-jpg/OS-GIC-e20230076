@@ -1,0 +1,20 @@
+  464  ./shm-producer
+  465  ./shm-consumer
+  466  ./shm-producer
+  467  ./shm-consumer
+  468  mkdir -p ~/activity2-work/task4_mq
+  469  cd ~/activity2-work/task4_mq
+  470  pwd
+  471  nano common.h
+  472  ls -l common.h
+  473  nano sender.c
+  474  ls -l common.h sender.c
+  475  nano receiver.c
+  476  ls -l receiver.c
+  477  gcc -o sender sender.c -lrt
+  478  gcc -o receiver receiver.c -lrt
+  479  ls -l
+  480  ./sender
+  481  ./receiver > result-mq-ipc.txt
+  482  cat result-mq-ipc.txt
+  483  history | tail -n 20 > command_used_mq.txt
