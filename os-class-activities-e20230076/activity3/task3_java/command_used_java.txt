@@ -1,0 +1,30 @@
+  124  javac --version
+  125  mkdir -p ~/activity3-work/task3_java
+  126  cd ~/activity3-work/task3_java
+  127  pwd
+  128  nano ThreadDemo.java
+  129  ls -l ThreadDemo.java
+  130  javac ThreadDemo.java
+  131  java ThreadDemo > result_thread_demo.txt 2>&1
+  132  cat result_thread_demo.txt
+  133  nano RunnableDemo.java
+  134  ls -l Runnabledemo.java
+  135  ls -l RunnableDemo.java
+  136  javac RunnableDemo.java
+  137  java RunnableDemo > resukt_runnable_demo.txt 2>&1
+  138  mv resukt_runnable_demo.txt result_runnable_demo.txt
+  139  cat result_runnable_demo.txt
+  140  nano PoolDemo.java
+  141  ls -l nano PoolDemo.java
+  142  ls -l Pooldemo.java
+  143  ls -l PoolDemo.java
+  144  javac PoolDemo.java
+  145  java PoolDemo > result_pool_demo.txt 2>&1
+  146  cat result_pool_demo.txt
+  147  java ThreadDemo
+  148  ls -l *.java result_*.txt command_used_java.txt
+  149  cd ~/activity3-rwork/task3_java
+  150  cd ~/activity3-work/task3_java
+  151  s -l *.java result_*.txt command_used_java.txt
+  152  ls -l *.java result_*.txt command_used_java.txt
+  153  history | tail -n 30 > command_used_java.txt

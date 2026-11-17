@@ -1,0 +1,17 @@
+Main thread (TID: 128417295583040): creating 4 threads...
+PID: 2406879 — use this to observe threads with ps or htop
+
+Thread 1 (TID: 128417292875456): starting work...
+Thread 2 (TID: 128417284482752): starting work...
+Thread 3 (TID: 128417276090048): starting work...
+Thread 4 (TID: 128417267697344): starting work...
+Thread 1 (TID: 128417292875456): done.
+Thread 2 (TID: 128417284482752): done.
+Thread 4 (TID: 128417267697344): done.
+Thread 3 (TID: 128417276090048): done.
+
+All threads completed.
+Expected counter value: 400000
+Actual counter value:   124974
+⚠️  Race condition detected! Counter is incorrect.
+This happens because multiple threads modify shared_counter simultaneously.

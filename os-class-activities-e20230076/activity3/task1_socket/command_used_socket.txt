@@ -1,0 +1,20 @@
+  540  gcc -o server server.c
+  541  gcc -o client client.c
+  542  ls -l
+  543  ./server
+  544  nano server.c
+  545  cd ~/activity3-work/task1_socket
+  546  gcc -o server server.c
+  547  gcc -o client client.c
+  548  ./server
+  549  $ ./server > result_server.txt 2>&1 &
+  550  $ sleep 1
+  551  $ ./client > result_client.txt 2>&1
+  552  $ wait cat result_server.txt result_client.txt > result_socket.txt
+  553  ./server > result_server.txt 2>&1 &
+  554  sleep 1
+  555  ./client > result_client.txt 2>&1
+  556  wait
+  557  cat result_server.txt result_client.txt > result_socket.txt
+  558  cat result_socket.txt
+  559  history | tail -n 20 > command_used_socket.txt

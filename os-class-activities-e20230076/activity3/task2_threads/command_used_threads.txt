@@ -1,0 +1,20 @@
+  561  mkdir -p ~activity3-work/task2_threads
+  562  cd ~activity3-work/task2_threads
+  563  pwd
+  564  clear
+  565  pwd
+  566  cd ~/activity3-work/task1_socket
+  567  rm -r -- './~/activity3-work/task2_threads'
+  568  rmdir -p -- './~/activity3-work' 2>/dev/null
+  569  mkdir -p ~/activity3-work/task2_threads
+  570  cd ~/activity3-work/task2_threads
+  571  pwd
+  572  nano thread.c
+  573  mv thread.c threads.c
+  574  ls -l threads.c
+  575  ./threads > result_threads.txt 2>&1
+  576  cat result_threads.txt
+  577  nano threads_mutex.c
+  578  gcc -o threads_mutex threads_mutex.c -pthread
+  579  ./threads_mutex > result_threads_mutex.txt 2>&1
+  580  history | tail -n 20 > command_used_threads.txt
