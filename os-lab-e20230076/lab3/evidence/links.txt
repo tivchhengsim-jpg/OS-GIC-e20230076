@@ -1,0 +1,28 @@
+
+=== BEFORE RENAME ===
+18743813 -rw-rw-r-- 2 gic-tiv-chhengsim gic-tiv-chhengsim 12 Nov 17 22:56 links/lemon-hard.txt
+18743814 lrwxrwxrwx 1 gic-tiv-chhengsim gic-tiv-chhengsim  9 Nov 17 22:58 links/lemon-soft.txt -> lemon.txt
+18743813 -rw-rw-r-- 2 gic-tiv-chhengsim gic-tiv-chhengsim 12 Nov 17 22:56 links/lemon.txt
+hard: version 300
+soft: version 300
+stored target: lemon.txt
+
+=== AFTER RENAME, BEFORE REPAIR ===
+18743813 -rw-rw-r-- 2 gic-tiv-chhengsim gic-tiv-chhengsim 12 Nov 17 22:56 links/lemon-backup.txt
+18743813 -rw-rw-r-- 2 gic-tiv-chhengsim gic-tiv-chhengsim 12 Nov 17 22:56 links/lemon-hard.txt
+18743814 lrwxrwxrwx 1 gic-tiv-chhengsim gic-tiv-chhengsim  9 Nov 17 22:58 links/lemon-soft.txt -> lemon.txt
+hard: version 300
+stored target: lemon.txt
+soft: cat: links/lemon-soft.txt: No such file or directory
+
+=== AFTER REPAIR ===
+18743813 -rw-rw-r-- 2 gic-tiv-chhengsim gic-tiv-chhengsim 12 Nov 17 22:56 links/lemon-backup.txt
+18743813 -rw-rw-r-- 2 gic-tiv-chhengsim gic-tiv-chhengsim 12 Nov 17 22:56 links/lemon-hard.txt
+18743304 lrwxrwxrwx 1 gic-tiv-chhengsim gic-tiv-chhengsim 16 Nov 18 23:47 links/lemon-soft.txt -> lemon-backup.txt
+stored target: lemon-backup.txt
+hard: version 300
+soft: version 300
+
+Decision I used a relative target because it remains valid when the entire folder is moved while keeping the same 
+internal structure. An absolute target could break because it refers to the original location.
+

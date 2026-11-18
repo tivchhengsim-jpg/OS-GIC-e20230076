@@ -1,0 +1,6 @@
+total 4
+19408531 lrwxrwxrwx 1 gic-tiv-chhengsim gic-tiv-chhengsim 20 Nov 19 00:28 first.txt -> ../rocket-backup.txt
+19408530 -rw-rw-r-- 2 gic-tiv-chhengsim gic-tiv-chhengsim 25 Nov 19 00:25 hard.txt
+19408532 lrwxrwxrwx 1 gic-tiv-chhengsim gic-tiv-chhengsim  9 Nov 19 00:25 second.txt -> first.txt
+checkpoint silver rocket
+checkpoint silver rocket
